@@ -1,0 +1,21 @@
+/* gallery/style.css */
+:root{--bg:#05060a;--muted:#9fb0c9}
+*{box-sizing:border-box}body{margin:0;font-family:Poppins,system-ui;background:linear-gradient(180deg,var(--bg),#071022);color:#f6f8fb;min-height:100vh;padding:28px}
+.wrap{max-width:960px;margin:0 auto}
+h1{font-size:28px;margin:0}
+.sub{color:var(--muted);margin-bottom:18px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:16px}
+.card{height:220px;border-radius:12px;overflow:hidden;position:relative;cursor:pointer;transition:transform .28s ease, box-shadow .28s}
+.card:hover{transform:translateY(-8px);box-shadow:0 20px 40px rgba(2,6,23,.6)}
+.face{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:22px;letter-spacing:4px}
+.red{background:linear-gradient(135deg,#ff4b4b,#ff835b)}
+.blue{background:linear-gradient(135deg,#2fb6ff,#4b6bff)}
+.purple{background:linear-gradient(135deg,#c56bff,#6b6bff)}
+.black{background:linear-gradient(135deg,#202124,#3b3b3f)}
+.card::after{
+  content:"";
+  position:absolute;inset:0;background:
+   radial-gradient(circle at 20% 20%, rgba(255,255,255,.06), transparent 10%),
+   linear-gradient(180deg,rgba(0,0,0,.06),transparent 40%);
+  mix-blend-mode:overlay;opacity:.9;
+}
